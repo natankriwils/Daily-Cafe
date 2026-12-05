@@ -17,7 +17,6 @@ class DashboardController extends Controller
         $monthStart = now()->startOfMonth();
         $monthEnd = now()->endOfMonth();
 
-        // 1. STATISTIK HARI INI (Hanya hitung pendapatan dari pesanan 'completed')
         $todayTotal = Order::query()
             ->whereBetween('created_at', [$todayStart, $todayEnd])
             ->where('status', 'completed')
