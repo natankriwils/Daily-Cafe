@@ -58,12 +58,12 @@
                         <p class="text-[11px] text-[#7A827E] mt-1 line-clamp-2" x-text="product.description"></p>
                     </div>
 
-                    <div class="flex justify-between items-center mt-4 pt-3 border-t border-[#FAF8F5]">
-                        <span class="font-extrabold text-sm md:text-base text-[#244C38]" 
+                    <div class="mt-3 pt-2.5 border-t border-[#FAF8F5] flex flex-col items-start gap-1.5">
+                        <span class="font-extrabold text-sm text-[#244C38] whitespace-nowrap leading-none"
                             x-text="formatRupiah(product.base_price)"></span>
-                        
+
                         <span :class="product.is_available ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-rose-50 text-rose-600 border-rose-200'"
-                            class="text-[9px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md border"
+                            class="text-[8px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded border whitespace-nowrap leading-none"
                             x-text="product.is_available ? 'Ready' : 'Empty'"></span>
                     </div>
                 </div>
